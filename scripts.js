@@ -101,8 +101,8 @@ const characters = [
 ];
 
 genBtn.addEventListener("click", function () {
-  reset();
   generate();
+  render();
 });
 
 clipboardOne.addEventListener("click", function () {
@@ -114,13 +114,14 @@ clipboardTwo.addEventListener("click", function () {
 });
 
 function generate() {
+  randomNumOne = "";
+  randomNumTwo = "";
   for (let i = 1; i <= 14; i++) {
     randomNumOne += characters[Math.floor(Math.random() * characters.length)];
   }
   for (let i = 1; i <= 14; i++) {
     randomNumTwo += characters[Math.floor(Math.random() * characters.length)];
   }
-  render();
 }
 
 function reset() {

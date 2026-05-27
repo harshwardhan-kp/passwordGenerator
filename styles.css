@@ -63,32 +63,24 @@ p {
     display: flex;
     justify-content: space-between;
     width: 80%;
-    flex-wrap: wrap;
 }
 
-.cpy-btn,
 .output-field {
+    height: 60px;
+    width: 49%;
+    background-color: #273549;
+    border-radius: 10px;
+    color: #5def92;
+    font-size: 30px;
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 60px;
-    width: 49%;
-    border-radius: 10px;
-    margin-bottom: 20px;
-    types: password;
+    overflow: scroll;
 }
 
-.output-field {
-    /*width: 50px;*/
-    /*margin: 0px;
-    padding: 0;*/
-    /*display: inline-block;*/
-
-    background-color: #273549;
-
-    color: #5def92;
-    font-size: 30px;
-    font-weight: 300;
-    /*text-align: center;*/
-    overflow: scroll;
+.out-pass {
+    display: flex;
+    margin: 0px;
+    display: inline-block;
+    margin: 0;
 }
