@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+    margin: 0px;
+    font-family: "Karla", sans-serif;
+}
+
+body {
+    background-color: #ecfdf5;
+    width: 80%;
+    margin: 0 auto;
+}
+
+header {
+    margin-top: 15%;
+}
+
+header h1 {
+    color: #2b283a;
+    margin: 0px 0px;
+    font-size: 70px;
+    font-weight: 700;
+}
+
+header span {
+    display: block;
+    color: #10b981;
+    margin: 0;
+}
+
+p {
+    color: #6b7280;
+    font-size: 35px;
+    margin-top: 20px;
+    font-weight: 300;
+}
+
+.btn {
+    margin-top: 40px;
+    font-size: 25px;
+    color: #ecfdf5;
+    background-color: #10b981;
+    border: 0;
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+.btn:hover {
+    background-color: #6b7280;
+}
+.btn:active {
+    cursor: pointer;
+    background-color: #2b283a;
+}
+
+.the-line {
+    margin: 50px 0;
+    width: 80%;
+    height: 0px;
+    border: 0.5px darkgrey solid;
+}
+
+.output-win {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    flex-wrap: wrap;
+}
+
+.cpy-btn,
+.output-field {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    width: 49%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    types: password;
+}
+
+.output-field {
+    /*width: 50px;*/
+    /*margin: 0px;
+    padding: 0;*/
+    /*display: inline-block;*/
+
+    background-color: #273549;
+
+    color: #5def92;
+    font-size: 30px;
+    font-weight: 300;
+    /*text-align: center;*/
+    overflow: scroll;
+}
